@@ -1,0 +1,12 @@
+# ShopLane — Data Analysis Findings
+
+**Dataset size:** 5,000 cleaned order records.
+
+### Finding 1: Orders by City
+Karachi recorded the highest number of orders, with **1,298 orders out of 5,000 (25.96%)**. The dataset contains 8 standardized city groups. Karachi is the leading city in order volume.
+
+### Finding 2: Orders by Product Category
+Fashion was the most popular product category, with **1,189 orders out of 5,000 (23.78%)**. The dataset contains 6 standardized product category groups.
+
+### Finding 3: Payment Method Distribution
+Cash On Delivery was the most frequently used payment method, accounting for **2,721 orders out of 5,000 (54.42%)**. More than half of all cleaned order records used this payment method.

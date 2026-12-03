@@ -1,0 +1,86 @@
+
+========================================
+SHOPLANE DATA QUALITY REPORT
+========================================
+
+Original Rows: 5120
+Original Columns: 11
+
+Duplicates Removed: 120
+
+Final Rows: 5000
+Final Columns: 11
+
+----------------------------------------
+MISSING VALUES
+----------------------------------------
+
+order_id           0
+order_date         0
+customer_id        0
+city               0
+category           0
+quantity           5
+unit_price         9
+payment            0
+delivery_days    200
+rating           755
+is_returned        0
+
+Total Missing Values: 969
+
+----------------------------------------
+DATA TYPES
+----------------------------------------
+
+order_id                  int64
+order_date       datetime64[us]
+customer_id              string
+city                     string
+category                 string
+quantity                float64
+unit_price                Int64
+payment                  string
+delivery_days           float64
+rating                  float64
+is_returned                bool
+
+----------------------------------------
+STANDARDIZED CITY NAMES
+----------------------------------------
+
+city
+Karachi       1298
+Lahore        1288
+Islamabad      605
+Peshawar       507
+Faisalabad     502
+Multan         320
+Rawalpindi     271
+Hyderabad      209
+
+----------------------------------------
+STANDARDIZED CATEGORIES
+----------------------------------------
+
+category
+Fashion           1189
+Groceries         1020
+Home & Kitchen     832
+Electronics        791
+Beauty             699
+Books              469
+
+----------------------------------------
+PAYMENT METHODS
+----------------------------------------
+
+payment
+Cash On Delivery    2721
+Card                1025
+Mobile Wallet        928
+Bank Transfer        326
+
+========================================
+END OF REPORT
+========================================
